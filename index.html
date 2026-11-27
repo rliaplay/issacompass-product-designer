@@ -1,0 +1,1251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ================================================================
+     PROTOTYPE vs PRODUCTION
+     This file is a prototype hosted on GitHub Pages for a take-home test.
+     Before it moves to issacompass.com, change:
+       1. robots: "noindex, follow"  ->  "index, follow"
+       2. canonical + og:url: uncomment and set to the confirmed production URL
+       3. BreadcrumbList: add the professions hub level once its URL is confirmed
+       4. DESTINATIONS (script at the end): add the Non-B / LTR application URLs once
+          confirmed, and switch those CTAs from the advisor / quiz routes if wanted
+       5. Footer: remove the prototype notice
+     ================================================================ -->
+
+<!-- D8 · Title and description written for product-designer visa searches.
+     Exact target keyword still to be checked for volume and intent (Semrush). -->
+<title>Thailand Visa for Product Designers (2026) | Issa Compass</title>
+<meta name="description" content="Remote, freelance or hired by a Thai company? See which Thailand visa may fit you as a product designer, what to prepare, and how to start with Issa Compass.">
+
+<!-- Intentional: noindex keeps this prototype from being indexed as a duplicate of a future production page. -->
+<meta name="robots" content="noindex, follow">
+<!-- Production only (URL to confirm):
+<link rel="canonical" href="https://www.issacompass.com/professions/thailand-visa-for-product-designers">
+<meta property="og:url" content="https://www.issacompass.com/professions/thailand-visa-for-product-designers">
+-->
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Thailand Visa for Product Designers (2026)">
+<meta property="og:description" content="Which Thailand visa may fit a product designer, what to prepare, and how to start an application.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1523731407965-2430cd12f5e4?auto=format&fit=crop&w=1200&q=70">
+<meta name="theme-color" content="#000000">
+
+<!-- Typography: Open Sans, the family issacompass.com uses -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+
+<!-- D8 · FAQPage structured data. Each answer matches the visible FAQ word for word.
+     Structured data helps search engines read the page; it does not guarantee rich results or AI citations. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does my employment situation affect my visa pathway?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's the main factor. Remote work for employers or clients outside Thailand points towards the Destination Thailand Visa (DTV). A job with a company in Thailand points towards a Non-Immigrant B visa with a work permit. The Long-Term Resident (LTR) visa has four categories with different criteria, so a high income alone doesn't qualify you. Your job title alone doesn't decide it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use my design portfolio as evidence of remote work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A portfolio can support your evidence of remote work, alongside documents such as an employment contract or client contracts. It isn't enough on its own and doesn't guarantee approval. Whether it's accepted depends on the embassy and your case, so Issa reviews it with you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I take on Thai clients while on a DTV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Whether this is allowed depends on your situation, so this page doesn't give a general answer. Talk to an Issa advisor about your case before taking on clients based in Thailand."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What documents might I need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on your pathway. For the DTV, the core documents include proof of at least 500,000 THB in a personal bank account, evidence of remote work for employers or clients outside Thailand and a valid passport. Issa recommends preparing 6 months of bank statements, with the funds maintained for at least the last 3 months. Additional documents can be embassy-specific. For example, the Royal Thai Consulate-General in Osaka announced that, for applications submitted from 31 August 2026, applicants must provide proof of permanent residence in the country where they apply and a criminal record clearance certificate from their country of nationality. Check the current checklist for your application location. The Non-B and LTR have their own requirements, which Issa checks with you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I work for a Thai company on a DTV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The DTV is intended for remote work for employers or clients outside Thailand. If a Thai company is hiring you, a Non-Immigrant B visa with a work permit may be the route instead, usually arranged with your employer. Confirm your case with Issa."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- D13 · Breadcrumb structured data. Two levels only: the professions hub URL is not confirmed. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.issacompass.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Thailand visa for product designers"}
+  ]
+}
+</script>
+
+<style>
+  :root{
+    /* Issa Compass palette, sampled from issacompass.com */
+    --bg:#F8FAF5; --surface:#FFFFFF; --ink:#111111; --ink-2:#2A2D29; --muted:#50564E;
+    --line:#E2E6DE; --line-strong:#C8CEC4;
+    --green-900:#0D5C46; --green-700:#0F7660; --mint:#E4F4EB; --mint-2:#F2FAF5;
+    --no:#9A3412;
+
+    /* Motion: strong ease-out, short durations */
+    --ease-out:cubic-bezier(0.23,1,0.32,1);
+    --press:160ms;
+
+    /* Type scale on a 17px base */
+    --fs-body:17px; --fs-small:14.5px; --fs-h3:19px; --fs-h2:clamp(27px,3.2vw,36px); --fs-h1:clamp(34px,4.8vw,52px);
+    --radius-lg:24px; --radius:16px;
+    --max:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs-body)/1.6 "Open Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;height:auto;display:block}
+  ::selection{background:var(--mint);color:var(--green-900)}
+  h1,h2,h3{text-wrap:balance}
+  p,li,summary{text-wrap:pretty}
+  a{color:var(--green-700);text-underline-offset:3px}
+  a:hover{color:var(--green-900)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  h1,h2,h3{margin:0;color:var(--ink)}
+  h1{font-size:var(--fs-h1);line-height:1.08;font-weight:800;letter-spacing:-0.025em}
+  h2{font-size:var(--fs-h2);line-height:1.15;font-weight:700;letter-spacing:-0.02em}
+  h3{font-size:var(--fs-h3);line-height:1.3;font-weight:700}
+  p{margin:0}
+  section{padding:80px 0}
+  .lead{font-size:18px;color:var(--muted);max-width:62ch;margin-top:12px}
+  .small{font-size:var(--fs-small);color:var(--muted)}
+
+  /* D4 · Buttons: one primary style, one secondary style */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:999px;font:600 16px/1.2 "Open Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;
+       transition:transform var(--press) var(--ease-out),background-color 150ms ease,box-shadow 150ms ease}
+  /* Keep the native hidden state effective even though .btn defines display:flex. */
+  .btn[hidden]{display:none !important}
+  .btn:active{transform:scale(0.97)}
+  .btn-primary{background:var(--ink);color:#fff}
+  .btn-secondary{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line-strong)}
+  @media (hover:hover) and (pointer:fine){
+    .btn-primary:hover{background:#2E2E2E;color:#fff}
+    .btn-secondary:hover{box-shadow:inset 0 0 0 1.5px var(--ink);color:var(--ink)}
+  }
+  :focus-visible{outline:3px solid var(--green-700);outline-offset:3px}
+
+
+  /* ================================================================
+     GLOBAL HEADER · rebuilt from issacompass.com (inspected 26 Nov 2026)
+     Fixed bar 68px, #FBFCF8, max-width 1280 / padding 32px, logo 176px,
+     1px #CCC7BE divider, 13.5px Open Sans nav links (#3A3A3A, 500, +0.01em),
+     underline grows on hover; selected item 600/black with full underline.
+     Border appears once the page scrolls, as on the reference.
+     ================================================================ */
+  :root{--hdr-h:68px}
+  body{padding-top:var(--hdr-h)}
+  [id]{scroll-margin-top:calc(var(--hdr-h) + 16px)}
+  .site-header{position:fixed;top:0;left:0;right:0;z-index:50;background:#FBFCF8;border-bottom:1px solid transparent;transition:border-color 300ms ease}
+  .site-header.is-scrolled{border-bottom-color:#E5E7EB}
+  .hdr{max-width:1280px;margin:0 auto;padding:0 32px;height:var(--hdr-h);display:flex;align-items:center}
+  .hdr-logo{display:inline-flex;align-items:center;flex-shrink:0}
+  .hdr-logo img{width:176px;height:auto;display:block}
+  .hdr-nav{display:flex;align-items:stretch;gap:20px;margin-left:32px;align-self:stretch;padding:12px 0}
+  .hdr-divider{width:1px;background:#CCC7BE;flex-shrink:0}
+  .hdr-nav>ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:32px}
+  .hdr-item{position:relative;display:flex;align-items:center;height:100%}
+  .nav-link{position:relative;display:flex;align-items:center;gap:4px;font:500 13.5px/24px "Open Sans",Inter,sans-serif;letter-spacing:.01em;color:#3A3A3A;text-decoration:none;white-space:nowrap;transition:color 220ms}
+  .nav-link::after{content:"";position:absolute;bottom:-3px;left:0;width:0;height:1.5px;background:currentColor;border-radius:1px;transition:width 240ms cubic-bezier(.2,.8,.2,1)}
+  .nav-link:hover{color:#000}
+  .nav-link:hover::after,.nav-link.is-selected::after{width:100%}
+  .nav-link.is-selected{font-weight:600;color:#000}
+  .nav-link .chev{width:12px;height:12px;color:#888;transition:transform 300ms}
+  .hdr-item:hover .chev,.hdr-item:focus-within .chev{transform:rotate(180deg)}
+
+  /* Dropdown panels: same surface as the reference (white 94%, 20px radius, layered shadow) */
+  .dd{position:absolute;top:100%;left:-8px;padding-top:12px;opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity 180ms ease,transform 180ms var(--ease-out),visibility 0s 180ms}
+  .hdr-item:hover .dd,.hdr-item:focus-within .dd{opacity:1;visibility:visible;transform:none;transition:opacity 180ms ease,transform 180ms var(--ease-out)}
+  .panel{background:rgba(255,255,255,.94);border:1px solid rgba(0,0,0,.08);border-radius:20px;padding:8px;
+         box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 20px 48px -20px rgba(0,0,0,.12),0 6px 18px -8px rgba(0,0,0,.08);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+  .dd-explore .panel{display:flex;width:520px}
+  .dd-countries{list-style:none;margin:0;padding:0 8px 0 0;width:188px;border-right:1px solid rgba(0,0,0,.06)}
+  .dd-countries button{display:flex;width:100%;align-items:center;justify-content:space-between;padding:10px 12px;border:0;border-radius:12px;background:none;font:400 16px/19px "Open Sans",sans-serif;color:#000;cursor:pointer;text-align:left}
+  .dd-countries button[aria-pressed="true"]{background:rgba(14,13,11,.06);font-weight:700}
+  .dd-countries button svg{width:14px;height:14px;color:#888}
+  .dd-visas{flex:1;padding:4px 8px}
+  .dd-visas ul{list-style:none;margin:0;padding:0}
+  .dd-visas a,.dd-list a{display:block;padding:10px 14px;border-radius:12px;font:600 15px/19px "Open Sans",sans-serif;color:#000;text-decoration:none}
+  .dd-insights .panel{width:400px;padding:16px}
+  .dd-cols{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}
+  .dd-label{font:600 11px/1 "Open Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#888;margin:4px 6px 8px}
+  .dd-cols ul{list-style:none;margin:0;padding:0}
+  .dd-cols a{display:block;padding:6px;border-radius:8px;font:600 14px/19px "Open Sans",sans-serif;color:#000;text-decoration:none}
+  .dd-more{display:block;margin:12px 6px 2px;padding-top:12px;border-top:1px solid rgba(0,0,0,.06);font:600 12px/17px "Open Sans",sans-serif;color:#0E6E56;text-decoration:none}
+  .dd-about .panel{width:190px}
+  .dd-list{list-style:none;margin:0;padding:0}
+  .dd-list a{font-weight:400;font-size:16px}
+  @media (hover:hover) and (pointer:fine){
+    .dd-visas a:hover,.dd-list a:hover,.dd-cols a:hover,.dd-countries button:hover{background:rgba(14,13,11,.05)}
+    .dd-more:hover{text-decoration:underline}
+  }
+
+  /* Right cluster: Log in pill + menu button */
+  .hdr-right{margin-left:auto;display:flex;align-items:center;gap:12px;position:relative}
+  .login{display:inline-flex;align-items:center;height:44px;padding:0 18px;border-radius:999px;font:600 14px/1 "Open Sans",sans-serif;color:#111;text-decoration:none;
+         background:rgba(14,13,11,.1);border:1px solid rgba(14,13,11,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 10px 28px -14px rgba(14,13,11,.22),0 0 0 1px rgba(14,13,11,.04);
+         transition:transform var(--press) var(--ease-out),background-color 150ms ease}
+  .login:hover{background:rgba(14,13,11,.14);color:#111}
+  .login:active{transform:scale(0.97)}
+  .menu-btn{width:44px;height:44px;border:0;border-radius:8px;background:none;cursor:pointer;display:grid;place-items:center;padding:0}
+  .menu-btn .bars{position:relative;width:18px;height:9px}
+  .menu-btn .bar{position:absolute;left:0;width:18px;height:1.6px;border-radius:1px;background:#0E0D0B;transition:transform 240ms var(--ease-out),top 240ms var(--ease-out)}
+  .menu-btn .bar:first-child{top:0}.menu-btn .bar:last-child{top:7px}
+  .menu-btn[aria-expanded="true"] .bar:first-child{top:3.5px;transform:rotate(45deg)}
+  .menu-btn[aria-expanded="true"] .bar:last-child{top:3.5px;transform:rotate(-45deg)}
+
+  /* Menu panel (desktop "more" menu and the full menu on mobile), as on the reference */
+  .menu{position:absolute;top:calc(100% + 12px);right:0;width:264px;padding:10px;max-height:calc(100vh - var(--hdr-h) - 24px);overflow:auto}
+  .menu[hidden]{display:none}
+  .menu ul{list-style:none;margin:0;padding:0}
+  .menu a,.menu .acc>button{display:flex;width:100%;align-items:center;justify-content:space-between;padding:11px 12px;border:0;border-radius:12px;background:none;font:600 15px/19px "Open Sans",sans-serif;color:#000;text-decoration:none;cursor:pointer;text-align:left}
+  .menu .acc>button svg{width:14px;height:14px;color:#888;transition:transform 240ms var(--ease-out)}
+  .menu .acc>button[aria-expanded="true"] svg{transform:rotate(180deg)}
+  .menu .sub a{font-weight:400;font-size:15px;padding:8px 12px 8px 24px}
+  .menu hr{border:0;border-top:1px solid rgba(0,0,0,.08);margin:8px 4px}
+  .menu .wa svg{width:18px;height:18px;margin-right:8px}
+  .menu .wa{justify-content:flex-start}
+  .menu .get-started{justify-content:center;margin-top:6px;height:44px;border-radius:999px;background:rgba(14,13,11,.1);border:1px solid rgba(14,13,11,.12);font-size:14px}
+  @media (hover:hover) and (pointer:fine){.menu a:hover,.menu .acc>button:hover{background:rgba(14,13,11,.05)}}
+
+  /* Switch to the compact header before the desktop navigation runs out of room. */
+  @media (max-width:960px){
+    .hdr{padding:0 20px}
+    .hdr-nav{display:none}
+    .hdr-logo img{width:150px}
+    .menu{position:fixed;top:calc(var(--hdr-h) + 8px);left:12px;right:12px;width:auto}
+  }
+
+  /* ---------- Page bar: breadcrumb + in-page navigation (this landing page only) ---------- */
+  .pagebar{border-bottom:1px solid var(--line)}
+  .pagebar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:14px;padding-bottom:14px}
+  .crumbs{font-size:13.5px;color:var(--muted)}
+  .crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .crumbs li+li::before{content:"/";margin-right:6px;color:var(--line-strong)}
+  .crumbs a{color:var(--muted)}
+  .onpage{display:flex;align-items:center;gap:20px;font-size:13.5px;min-width:0}
+  .onpage>span{color:var(--muted);white-space:nowrap}
+  .onpage ul{list-style:none;margin:0;padding:0;display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+  .onpage ul::-webkit-scrollbar{display:none}
+  .onpage .nav-link{font-size:13.5px}
+  @media (max-width:767px){
+    .pagebar .wrap{flex-direction:column;align-items:flex-start}
+    .onpage{width:100%;gap:12px}
+    .onpage ul{gap:16px;padding-bottom:2px}
+  }
+
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
+  /* ---------- Hero ----------
+     Visual language matched to Issa's profession pages (Digital Marketers, inspected 26 Nov 2026):
+     2-column grid, gap 48px, items centred; 13.7px/600 teal eyebrow; 48px/700 H1 (-0.02em);
+     17.3px/500 description at 75% black; 50px pill buttons (black primary, stone-outline secondary);
+     right column = 460px visual: centre icon disc, radar rings, dashed connectors and four
+     tilted floating info cards. Structure: selector option → expanded pathway → CTA. */
+  .hero{padding:48px 0 72px}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+  .eyebrow{font-size:13.68px;font-weight:600;letter-spacing:.06em;color:#0E6E56}
+  .hero h1{margin-top:16px;font-size:clamp(34px,4vw,48px);line-height:1.05;font-weight:700;letter-spacing:-0.02em}
+  .hero-desc{margin-top:18px;font-size:17.28px;line-height:1.65;font-weight:500;color:rgba(0,0,0,.75);max-width:52ch}
+  .hero .btn{min-height:50px;padding:12px 26px;font-size:15px;font-weight:700;border-radius:100px}
+  .hero .btn-primary{background:#000;box-shadow:inset 0 0 0 1px rgba(14,110,86,.35)}
+  .hero .btn-secondary{padding:12px 22px;font-weight:600;box-shadow:inset 0 0 0 1px #D6D3D1}
+  .hero .cta-row{margin-top:20px}
+
+  /* D10 · Situation selector: one stacked component, radio behaviour + accordion.
+     Each option is a single container; choosing it highlights the container and
+     expands that pathway's explanation and buttons inside it. One open at a time. */
+  .switch{margin:28px 0 0;border:0;padding:0;min-width:0}
+  .switch legend{padding:0;font-size:15px;font-weight:700;color:var(--ink)}
+  .switch-hint{margin-top:4px;font-size:14px;color:var(--muted)}
+  .options{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+  .sit{position:relative;border-radius:12px;background:#fff;box-shadow:inset 0 0 0 1px #D6D3D1;transition:box-shadow 150ms ease,background-color 150ms ease}
+  .sit.is-open{background:rgba(14,110,86,.035);box-shadow:inset 0 0 0 1.5px #0E6E56}
+  @media (hover:hover) and (pointer:fine){.sit:not(.is-open):hover{box-shadow:inset 0 0 0 1px #57534E}}
+  .sit input{position:absolute;width:1px;height:1px;opacity:0;margin:0;pointer-events:none}
+  .sit label{display:grid;grid-template-columns:18px minmax(0,1fr) auto;column-gap:12px;align-items:start;padding:14px 16px;cursor:pointer;border-radius:12px}
+  .sit input:focus-visible+label{outline:3px solid var(--green-700);outline-offset:2px}
+  .sit .dot{width:18px;height:18px;margin-top:2px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 1.5px #A8A29E;transition:box-shadow 150ms ease}
+  .sit input:checked+label .dot{box-shadow:inset 0 0 0 5.5px #0E6E56}
+  .sit-text{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .sit-title{font-size:15px;font-weight:600;line-height:1.4;color:var(--ink)}
+  .sit-desc{font-size:13.5px;line-height:1.45;color:var(--muted)}
+  .sit-visa{align-self:start;font-size:12px;font-weight:700;white-space:nowrap;padding:2px 8px;border-radius:6px;background:rgba(14,110,86,.08);color:#0E6E56}
+
+  /* Expanded pathway, inside the option's container. Grid-rows trick animates to content height. */
+  .sit-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows 240ms var(--ease-out)}
+  .sit-panel>.inner{overflow:hidden;min-height:0;visibility:hidden;transition:visibility 0s 240ms}
+  .sit.is-open .sit-panel{grid-template-rows:1fr}
+  .sit.is-open .sit-panel>.inner{visibility:visible;transition:visibility 0s}
+  .sit-body{margin:0 16px 0 46px;padding:14px 0 18px;border-top:1px solid rgba(14,110,86,.18)}
+  .result-label{font-size:12.5px;font-weight:700;color:#0E6E56}
+  .result-title{margin-top:2px;font-size:18px;line-height:1.3;font-weight:700;letter-spacing:-0.01em}
+  .result-lead{margin-top:6px;font-size:15px;line-height:1.6;color:var(--ink-2)}
+  .result-sub{margin-top:12px;font-size:13.5px;font-weight:700;color:var(--ink)}
+  .considerations{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:5px;font-size:14.5px;line-height:1.5;color:var(--ink-2)}
+  .considerations li{display:flex;gap:9px}
+  .considerations li::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:#0E6E56;margin-top:9px}
+  .cons-group{margin-top:10px;font-size:12.5px;font-weight:600;color:var(--muted)}
+  .cons-group+.considerations{margin-top:4px}
+  .facts-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0}
+  .facts-row div{background:#fff;border-radius:10px;padding:7px 11px;box-shadow:inset 0 0 0 1px #DCEFE4}
+  .facts-row dt{font-size:12px;color:var(--muted)}
+  .facts-row dd{margin:0;font-size:14.5px;font-weight:700}
+  .checked{margin-top:10px;font-size:12.5px;color:var(--muted)}
+  .result-note{margin-top:10px;font-size:13.5px;line-height:1.55;color:var(--muted)}
+  .sit-body .cta-row{margin-top:16px}
+
+  /* D6 + D12 · Trust line under the buttons, as on the reference */
+  .trust{margin-top:14px;font-size:13px;line-height:1.6;color:var(--muted)}
+  .trust .sep{color:#D6D3D1;margin:0 6px}
+
+  /* Supporting visual (decorative; facts also live in the result text) */
+  .visual{position:sticky;top:calc(var(--hdr-h) + 40px);height:460px;margin-top:40px;display:flex;align-items:center;justify-content:center;user-select:none}
+  .visual svg.lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .ring{position:absolute;width:208px;height:208px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(14,110,86,.1);animation:radar 4s ease-out infinite;pointer-events:none}
+  .ring.r2{animation-delay:1.33s}.ring.r3{animation-delay:2.66s}
+  .disc{position:relative;z-index:1;width:96px;height:96px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 1px rgba(231,229,228,.6),0 8px 30px rgba(0,0,0,.12);display:grid;place-items:center;color:#0E6E56;animation:discFloat 3.5s ease-in-out infinite}
+  .disc svg{width:40px;height:40px}
+  .fcard{position:absolute;z-index:2;display:flex;align-items:center;gap:12px;min-width:150px;padding:12px 14px;border-radius:12px;background:#fff;
+         box-shadow:inset 0 0 0 1px rgba(231,229,228,.8),0 8px 30px rgba(0,0,0,.12);transition:opacity 200ms var(--ease-out),filter 200ms var(--ease-out)}
+  .visual.is-switching .fcard{opacity:0;filter:blur(2px)}
+  .fcard .ic{flex:none;width:36px;height:36px;border-radius:8px;background:rgba(14,110,86,.1);color:#0E6E56;display:grid;place-items:center}
+  .fcard .ic svg{width:16px;height:16px}
+  .fcard small{display:block;margin-bottom:4px;font:400 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.02em;text-transform:uppercase;color:#888}
+  .fcard b{display:block;font-size:14px;line-height:1.1;font-weight:700;color:#000}
+  .fcard.c1{top:32px;left:12px;animation:floatA 8s ease-in-out infinite}
+  .fcard.c2{top:32px;right:12px;animation:floatB 9s ease-in-out infinite}
+  .fcard.c3{bottom:32px;left:12px;animation:floatC 11s ease-in-out infinite}
+  .fcard.c4{bottom:32px;right:12px;animation:floatA 8s ease-in-out infinite reverse}
+  @keyframes radar{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.8);opacity:0}}
+  @keyframes discFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-6px) rotate(1deg)}}
+  @keyframes floatA{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-10px) rotate(-6deg)}}
+  @keyframes floatB{0%,100%{transform:translateY(0) rotate(8deg)}50%{transform:translateY(8px) rotate(10deg)}}
+  @keyframes floatC{0%,100%{transform:translate(0,0) rotate(2deg)}50%{transform:translate(6px,-6px) rotate(0)}}
+
+  @media (max-width:900px){
+    .hero{padding:32px 0 56px}
+    .hero-grid{grid-template-columns:minmax(0,1fr);gap:0}
+    .visual{display:none}
+  }
+  @media (max-width:520px){
+    .sit label{grid-template-columns:18px minmax(0,1fr);padding:14px}
+    .sit-visa{grid-column:2;justify-self:start;margin-top:6px}
+    .sit-body{margin:0 14px 0 14px}
+    .hero .cta-row .btn{flex:1 1 100%}
+  }
+
+  /* ---------- Visa options (D3): comparison of pathways ---------- */
+  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+  .card{background:var(--surface);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:12px;box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow 150ms ease}
+  .card.is-match{box-shadow:inset 0 0 0 2px #0E6E56}
+  .card-kicker{font-size:13px;font-weight:600;color:#0E6E56}
+  .card h3{margin-top:-4px}
+  .card-dl{margin:4px 0 8px;display:flex;flex-direction:column;gap:12px}
+  .card-dl dt{font-size:12.5px;font-weight:700;color:var(--muted)}
+  .card-dl dd{margin:2px 0 0;font-size:15px;line-height:1.55;color:var(--ink-2)}
+  .card .btn{margin-top:auto;align-self:flex-start}
+  @media (max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
+
+  /* ---------- What to prepare (D5) ---------- */
+  .prep-legend{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:13.5px;color:var(--muted)}
+  .src-tag{display:inline-block;font-size:12px;font-weight:700;line-height:1.5;padding:2px 8px;border-radius:6px}
+  .src-tag.official{background:rgba(14,110,86,.08);color:#0E6E56}
+  .src-tag.case{background:#F1EFEC;color:#57534E}
+  .prep-legend{gap:8px 24px}
+  .prep-legend .leg{display:inline-flex;align-items:center;gap:8px}
+  .prep-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+  .prep{padding:22px;border-radius:var(--radius);background:var(--bg);display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+  .prep p{font-size:15px;line-height:1.6;color:var(--ink-2)}
+  .source{font-size:13.5px;color:var(--muted);margin-top:16px}
+  @media (max-width:900px){.prep-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+  @media (max-width:600px){.prep-grid{grid-template-columns:minmax(0,1fr)}}
+
+  /* ---------- Costs and processing time (D6, D7) ---------- */
+  .cost-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .cost-card{padding:22px;border-radius:var(--radius);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;gap:8px}
+  .cost-card p{font-size:15px;line-height:1.6;color:var(--ink-2)}
+  .cost-card .cost-figure{font-size:26px;font-weight:700;letter-spacing:-0.01em;color:var(--ink);font-variant-numeric:tabular-nums}
+  .cost-card .cost-figure-text{font-size:18px;line-height:1.35}
+  .cost-figure span{font-size:14px;font-weight:600;color:var(--muted);margin-left:4px;letter-spacing:0}
+  .guarantee{margin-top:16px;display:flex;gap:12px;align-items:flex-start;padding:18px 22px;border-radius:var(--radius);background:var(--mint)}
+  .guarantee svg{flex:none;width:22px;height:22px;color:#0E6E56;margin-top:1px}
+  .guarantee p{font-size:15px;line-height:1.6;color:var(--ink-2)}
+  .guarantee p+p{margin-top:8px}
+  .guarantee a{color:#0E6E56;font-weight:600}
+  @media (max-width:900px){.cost-grid{grid-template-columns:minmax(0,1fr)}}
+
+  /* Hero: general guidance link, visible only before a situation is chosen */
+  .hint-link{margin-top:14px;font-size:14px;color:var(--muted)}
+  .hint-link a{color:#0E6E56;font-weight:600}
+
+  /* ---------- How it works (D5) ---------- */
+  .band{background:var(--surface);border-block:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:36px 0 0;padding:0;list-style:none}
+  .step{padding:24px;border-radius:var(--radius);background:var(--bg)}
+  .step-num{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:14px}
+  .step p{color:var(--muted);font-size:15.5px;margin-top:6px}
+  @media (max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+
+  /* ---------- Compare ---------- */
+  .table-wrap{overflow-x:auto;margin-top:32px;background:var(--surface);border-radius:var(--radius);box-shadow:inset 0 0 0 1px var(--line)}
+  .compare{width:100%;border-collapse:collapse;min-width:560px;font-size:15.5px}
+  .compare th,.compare td{padding:16px 20px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  .compare thead th{font-size:14px;color:var(--muted);font-weight:700}
+  .compare tbody th{font-weight:700}
+  .compare tr:last-child th,.compare tr:last-child td{border-bottom:0}
+  .compare .hl{background:var(--mint-2)}
+
+  /* D13 · Related guides */
+  .guides{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+  .guide{display:block;padding:20px;border-radius:var(--radius);background:var(--bg);text-decoration:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);
+         transition:transform var(--press) var(--ease-out),box-shadow 150ms ease}
+  .guide:active{transform:scale(0.98)}
+  .guide b{display:block;font-size:16px;line-height:1.35}
+  .guide span{display:block;font-size:14.5px;color:var(--muted);margin-top:6px}
+  @media (hover:hover) and (pointer:fine){.guide:hover{box-shadow:inset 0 0 0 1.5px var(--ink);color:var(--ink)}}
+  @media (max-width:760px){.guides{grid-template-columns:minmax(0,1fr)}}
+
+  /* ---------- FAQ (D8) ---------- */
+  .faq{margin-top:28px;display:flex;flex-direction:column;gap:10px}
+  details{background:var(--surface);border-radius:12px;padding:0 20px;box-shadow:inset 0 0 0 1px var(--line)}
+  summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:700;font-size:17px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary svg{flex:none;width:20px;height:20px;color:var(--muted);transition:transform 200ms var(--ease-out)}
+  details[open] summary svg{transform:rotate(45deg)}
+  details p{padding:0 0 18px;color:var(--ink-2);max-width:68ch}
+  .advisor{margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:20px 22px;border-radius:var(--radius);background:var(--mint)}
+  .advisor p{font-weight:600}
+
+  /* ---------- Closing (D9) ---------- */
+  .closing{background:var(--green-900);color:#fff;border-radius:var(--radius-lg);padding:48px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center}
+  .closing h2{color:#fff}
+  .closing p{color:#D3ECE1;margin-top:10px}
+  .closing .btn-primary{background:#fff;color:var(--ink)}
+  .closing .btn-secondary{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+  @media (hover:hover) and (pointer:fine){
+    .closing .btn-primary:hover{background:#E6F2EC;color:var(--ink)}
+    .closing .btn-secondary:hover{box-shadow:inset 0 0 0 1.5px #fff;color:#fff}
+  }
+  .closing .cta-row{justify-content:flex-end;margin-top:0}
+  @media (max-width:900px){.closing{grid-template-columns:minmax(0,1fr);padding:32px}.closing .cta-row{justify-content:flex-start}}
+
+  footer{background:#111111;color:#B9BDB6;padding:40px 0;font-size:14px;margin-top:80px}
+  footer a{color:#E4E7E0}
+  .foot{display:flex;flex-direction:column;gap:10px}
+  .foot-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding-bottom:20px;margin-bottom:6px;border-bottom:1px solid rgba(255,255,255,.12)}
+  .foot-logo{height:24px;width:auto;filter:invert(1)}
+  .foot-links{display:flex;flex-wrap:wrap;gap:8px 22px}
+  .foot-links a{text-decoration:none}
+  .foot-links a:hover{text-decoration:underline}
+  .foot-disclaimer{max-width:760px;line-height:1.6}
+  .foot-proto{font-size:13px;color:#8E928B}
+
+  /* D2 + D9 · Mobile sticky CTA: hidden while the hero or closing buttons are on screen */
+  .sticky-cta{display:none}
+  @media (max-width:760px){
+    .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(248,250,245,.97);border-top:1px solid var(--line);
+                transform:translateY(100%);transition:transform 240ms var(--ease-out)}
+    .sticky-cta.is-visible{transform:translateY(0)}
+    body.menu-open .sticky-cta{transform:translateY(100%)}
+    .sticky-cta .btn{width:100%}
+    body{padding-bottom:76px}
+    section{padding:60px 0}
+  }
+
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .visual .ring,.visual .disc,.visual .fcard{animation:none}
+    .ring{opacity:.5}
+    .fcard,.visual.is-switching .fcard{transition:opacity 150ms ease;filter:none}
+    .btn,.sit label,.guide,summary svg{transition:background-color 150ms ease,box-shadow 150ms ease,color 150ms ease}
+    .btn:active,.sit label:active,.guide:active{transform:none}
+    .sit,.sit .dot,.sit-panel,.sit-panel>.inner{transition:none}
+    .sticky-cta{transition:none}
+    .dd,.nav-link::after,.menu-btn .bar,.menu .acc>button svg,.nav-link .chev{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     GLOBAL ISSA COMPASS HEADER
+     Structure, labels and destinations copied from issacompass.com
+     (Digital Marketers page, inspected 26 Nov 2026). Relative links on the
+     reference are written as absolute issacompass.com URLs so they work from
+     GitHub Pages. "Insights" is the selected item because profession pages sit
+     under Insights → Tips for (the reference marks "Explore visas", which the
+     audit flagged as a mismatch).
+     ============================================================ -->
+<header class="site-header" id="site-header">
+  <div class="hdr">
+    <a class="hdr-logo" href="https://www.issacompass.com/" data-track="nav_logo">
+      <img src="https://www.issacompass.com/assets/logo-black.svg" alt="Issa Compass" width="176" height="28">
+    </a>
+
+    <nav class="hdr-nav" aria-label="Issa Compass">
+      <div class="hdr-divider" aria-hidden="true"></div>
+      <ul>
+        <li class="hdr-item">
+          <a class="nav-link" href="https://www.issacompass.com/thailand-visas" aria-haspopup="true">Explore visas<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+          <div class="dd dd-explore">
+            <div class="panel">
+              <ul class="dd-countries">
+                <li><button type="button" data-country="thailand" aria-pressed="true">Thailand<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></li>
+                <li><button type="button" data-country="vietnam" aria-pressed="false">Vietnam<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></li>
+                <li><button type="button" data-country="indonesia" aria-pressed="false">Indonesia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></li>
+                <li><button type="button" data-country="sri-lanka" aria-pressed="false">Sri Lanka<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></li>
+                <li><button type="button" data-country="cambodia" aria-pressed="false">Cambodia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></li>
+                <li><button type="button" data-country="laos" aria-pressed="false">Laos<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></li>
+              </ul>
+              <div class="dd-visas">
+                <ul data-visas="thailand">
+                  <li><a href="https://www.issacompass.com/thailand-visas">All visas</a></li>
+                  <li><a href="https://www.issacompass.com/visas/destination-thailand-visa">DTV</a></li>
+                  <li><a href="https://www.issacompass.com/visas/long-term-resident-visa">LTR</a></li>
+                  <li><a href="https://www.issacompass.com/retire-in-thailand-7km">Retirement</a></li>
+                  <li><a href="https://www.issacompass.com/visas/thailand-visa-for-spouses">Spouse</a></li>
+                  <li><a href="https://www.issacompass.com/visas/thailand-privilege-visa">Elite</a></li>
+                  <li><a href="https://www.issacompass.com/visas/thailand-smart-visa">SMART</a></li>
+                  <li><a href="https://www.issacompass.com/ed-plus">ED Plus</a></li>
+                </ul>
+                <ul data-visas="vietnam" hidden><li><a href="https://www.issacompass.com/vietnam-visas">All visas</a></li></ul>
+                <ul data-visas="indonesia" hidden><li><a href="https://www.issacompass.com/indonesia-visas">All visas</a></li></ul>
+                <ul data-visas="sri-lanka" hidden><li><a href="https://www.issacompass.com/sri-lanka-visas">All visas</a></li></ul>
+                <ul data-visas="cambodia" hidden><li><a href="https://www.issacompass.com/cambodia-visas">All visas</a></li></ul>
+                <ul data-visas="laos" hidden><li><a href="https://www.issacompass.com/laos-visas">All visas</a></li></ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="hdr-item">
+          <a class="nav-link is-selected" href="https://www.issacompass.com/insights" aria-haspopup="true">Insights<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+          <div class="dd dd-insights">
+            <div class="panel">
+              <div class="dd-cols">
+                <div>
+                  <p class="dd-label">Learn</p>
+                  <ul>
+                    <li><a href="https://www.issacompass.com/find-my-visa">Find my visa</a></li>
+                    <li><a href="https://www.issacompass.com/visa-faq">Visa FAQ</a></li>
+                    <li><a href="https://www.issacompass.com/90-day-report">90-Day Report</a></li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="dd-label">Tips for</p>
+                  <ul>
+                    <li><a href="https://www.issacompass.com/professions/thailand-visa-for-software-developers">Software Developers</a></li>
+                    <li><a href="https://www.issacompass.com/professions/thailand-visa-for-online-teachers">Online Teachers</a></li>
+                    <li><a href="https://www.issacompass.com/professions/thailand-visa-for-startup-founders">Startup Founders</a></li>
+                    <li><a href="https://www.issacompass.com/professions/thailand-visa-for-digital-marketers">Digital Marketers</a></li>
+                  </ul>
+                </div>
+              </div>
+              <a class="dd-more" href="https://www.issacompass.com/insights">See more insights</a>
+            </div>
+          </div>
+        </li>
+        <li class="hdr-item"><a class="nav-link" href="https://www.issacompass.com/partners">Partners</a></li>
+        <li class="hdr-item">
+          <a class="nav-link" href="https://www.issacompass.com/about" aria-haspopup="true">About<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+          <div class="dd dd-about">
+            <div class="panel">
+              <ul class="dd-list">
+                <li><a href="https://www.issacompass.com/about">Our Team</a></li>
+                <li><a href="https://www.issacompass.com/technology">Our Tech</a></li>
+                <li><a href="https://www.issacompass.com/reviews">Reviews</a></li>
+                <li><a href="https://www.issacompass.com/news">News</a></li>
+                <li><a href="https://www.issacompass.com/careers">Careers</a></li>
+                <li><a href="https://www.issacompass.com/internship">Internship</a></li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="hdr-item"><a class="nav-link" href="https://www.issacompass.com/contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hdr-right">
+      <a class="login" href="https://app.issacompass.com">Log in</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">
+        <span class="bars" aria-hidden="true"><span class="bar"></span><span class="bar"></span></span>
+      </button>
+      <div class="menu panel" id="site-menu" hidden>
+        <ul>
+          <li><a href="https://www.issacompass.com/find-my-visa">Find my visa</a></li>
+          <li class="acc">
+            <button type="button" aria-expanded="false" aria-controls="m-explore">Explore visas<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="m-explore" hidden>
+              <li><a href="https://www.issacompass.com/thailand-visas">Thailand</a></li>
+              <li><a href="https://www.issacompass.com/vietnam-visas">Vietnam</a></li>
+              <li><a href="https://www.issacompass.com/indonesia-visas">Indonesia</a></li>
+              <li><a href="https://www.issacompass.com/sri-lanka-visas">Sri Lanka</a></li>
+              <li><a href="https://www.issacompass.com/cambodia-visas">Cambodia</a></li>
+              <li><a href="https://www.issacompass.com/laos-visas">Laos</a></li>
+            </ul>
+          </li>
+          <li><a href="https://www.issacompass.com/insights">Insights</a></li>
+          <li class="acc">
+            <button type="button" aria-expanded="false" aria-controls="m-about">About<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="sub" id="m-about" hidden>
+              <li><a href="https://www.issacompass.com/about">Our Team</a></li>
+              <li><a href="https://www.issacompass.com/technology">Our Tech</a></li>
+              <li><a href="https://www.issacompass.com/reviews">Reviews</a></li>
+              <li><a href="https://www.issacompass.com/news">News</a></li>
+              <li><a href="https://www.issacompass.com/careers">Careers</a></li>
+              <li><a href="https://www.issacompass.com/internship">Internship</a></li>
+            </ul>
+          </li>
+          <li><a href="https://www.issacompass.com/contact">Contact</a></li>
+          <li><a href="https://www.issacompass.com/partners">Partners</a></li>
+        </ul>
+        <hr>
+        <a class="wa" id="menu-advisor" href="https://wa.me/66626826204" rel="noopener" target="_blank" data-cta="talk-to-advisor" data-placement="global-menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 7.6 19.3z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .9c-1-.4-1.8-1.2-2.2-2.2l.9-1-1-2z"/></svg>Ask an advisor</a>
+        <a class="get-started" href="https://app.issacompass.com/welcome/desktop/carousel">Get started</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Breadcrumb + in-page navigation for this landing page. Sits below the global header
+     (not sticky) so the two navigations never compete. -->
+<div class="pagebar">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="https://www.issacompass.com/">Home</a></li>
+        <li aria-current="page">Thailand visa for product designers</li>
+      </ol>
+    </nav>
+    <nav class="onpage" aria-label="On this page">
+      <span>On this page</span>
+      <ul>
+        <li><a class="nav-link" href="#options">Visa options</a></li>
+        <li><a class="nav-link" href="#prepare">What to prepare</a></li>
+        <li><a class="nav-link" href="#costs">Costs</a></li>
+        <li><a class="nav-link" href="#how-it-works">How it works</a></li>
+        <li><a class="nav-link" href="#compare">Visa-free vs DTV</a></li>
+        <li><a class="nav-link" href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+
+<main>
+
+<!-- ============================================================
+     HERO · Identify work situation → Explore relevant visa pathway → Take the appropriate next step
+     Layout follows Issa's profession-page hero (two columns, supporting visual on the right).
+     D1  Before a choice: the three options, collapsed, with a neutral instruction. No option is preselected.
+     D10 One stacked selector with radio behaviour + accordion: choosing an option highlights it and
+         expands that pathway (explanation, considerations, facts, buttons) inside the same container.
+         Choosing another collapses the first. The visual's info cards follow the choice.
+     D2  Each expanded option carries its own visa-specific primary button; the closing and sticky
+         buttons follow the choice. LTR leads to an eligibility step (visa quiz), not an application.
+     D4  Consistent CTA styling, with the action label and destination adapted to the selected pathway.
+     D6/D12 Guarantee and Issa's own figures, said once, attributed.
+     D11 Source and check date next to the DTV facts.
+     No result guarantees eligibility. Unconfirmed details are left out of the page and listed in the project notes.
+     ============================================================ -->
+<section class="hero" data-decision="D1 D2 D4 D6 D10 D11 D12">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Thailand visa guide for product designers</p>
+      <h1>Which Thailand Visa Is Right for Your Work as a Product Designer?</h1>
+      <p class="hero-desc">Your visa depends on who you work for, not your job title. Choose your situation to see which pathway may fit before you start an application.</p>
+
+      <fieldset class="switch" id="situation-selector">
+        <legend>Which best describes your work?</legend>
+        <p class="switch-hint">Select a situation to explore the relevant visa pathway.</p>
+        <div class="options">
+
+          <div class="sit" data-sit="remote-overseas">
+            <input type="radio" name="situation" id="s-remote" value="remote-overseas" aria-describedby="s-remote-d" aria-controls="p-remote">
+            <label for="s-remote" id="s-remote-l"><span class="dot" aria-hidden="true"></span><span class="sit-text"><span class="sit-title">I work remotely for a company or clients outside Thailand</span><span class="sit-desc" id="s-remote-d">For employees and freelancers working with overseas companies or clients.</span></span><span class="sit-visa">DTV</span></label>
+            <div class="sit-panel"><div class="inner">
+              <div class="sit-body" id="p-remote" role="region" aria-labelledby="s-remote-l">
+                <p class="result-label">Pathway to explore</p>
+                <h2 class="result-title">Destination Thailand Visa (DTV)</h2>
+                <p class="result-lead">The DTV's workcation category is intended for remote work for companies or clients outside Thailand, so it may suit remote employees and freelancers. It doesn't guarantee eligibility.</p>
+                <p class="result-sub">Key eligibility considerations</p>
+                <ul class="considerations">
+                  <li><span>Your work is for employers or clients outside Thailand</span></li>
+                  <li><span>You'll need financial evidence and evidence of your remote work. <a href="#prepare">See what to prepare</a></span></li>
+                  <li><span>Working with clients based in Thailand depends on your case, so ask an advisor</span></li>
+                </ul>
+                <dl class="facts-row" aria-label="DTV at a glance">
+                  <div><dt>Validity</dt><dd>5 years</dd></div>
+                  <div><dt>Stay per entry</dt><dd>Up to 180 days</dd></div>
+                  <div><dt>Entries</dt><dd>Multiple</dd></div>
+                </dl>
+                <p class="checked">Visa facts checked 27 November 2026 against <a href="https://www.issacompass.com/visas/destination-thailand-visa">Issa's DTV guide</a>. Rules can change and differ by embassy.</p>
+                <div class="cta-row">
+                  <a class="btn btn-primary" href="https://app.issacompass.com/welcome/d1y?visa=dtv" data-cta="explore-application" data-dest="apply" data-visa="dtv" data-placement="hero">Explore DTV application</a>
+                  <a class="btn btn-secondary" href="https://wa.me/66626826204" data-cta="talk-to-advisor" data-dest="advisor" data-visa="dtv" data-placement="hero">Talk to an advisor</a>
+                </div>
+              </div>
+            </div></div>
+          </div>
+
+          <div class="sit" data-sit="thai-job-offer">
+            <input type="radio" name="situation" id="s-thai" value="thai-job-offer" aria-describedby="s-thai-d" aria-controls="p-thai">
+            <label for="s-thai" id="s-thai-l"><span class="dot" aria-hidden="true"></span><span class="sit-text"><span class="sit-title">I have a job offer from a company in Thailand</span><span class="sit-desc" id="s-thai-d">For professionals planning to work for a Thai employer.</span></span><span class="sit-visa">Non-B</span></label>
+            <div class="sit-panel"><div class="inner">
+              <div class="sit-body" id="p-thai" role="region" aria-labelledby="s-thai-l">
+                <p class="result-label">Pathway to explore</p>
+                <h2 class="result-title">Non-Immigrant B visa and work permit</h2>
+                <p class="result-lead">Working for a company in Thailand is usually done on a Non-Immigrant B visa with a work permit. The DTV isn't intended for employment by a Thai company.</p>
+                <p class="result-sub">Key eligibility considerations</p>
+                <ul class="considerations">
+                  <li><span>You have a job offer from a company in Thailand</span></li>
+                  <li><span>A work permit is required, usually arranged with your Thai employer</span></li>
+                  <li><span>Documents and timing depend on your employer and role, so an advisor can go through them with you</span></li>
+                </ul>
+                <div class="cta-row">
+                  <a class="btn btn-primary" href="https://wa.me/66626826204" data-cta="talk-to-advisor" data-dest="advisor" data-visa="non-b" data-placement="hero">Ask an advisor about Non-B</a>
+                  <a class="btn btn-secondary" href="https://www.issacompass.com/find-my-visa" data-cta="eligibility-check" data-dest="quiz" data-visa="non-b" data-placement="hero">Take the 2-minute visa quiz</a>
+                </div>
+              </div>
+            </div></div>
+          </div>
+
+          <div class="sit" data-sit="ltr-residency">
+            <input type="radio" name="situation" id="s-ltr" value="ltr-residency" aria-describedby="s-ltr-d" aria-controls="p-ltr">
+            <label for="s-ltr" id="s-ltr-l"><span class="dot" aria-hidden="true"></span><span class="sit-text"><span class="sit-title">I'm a high-income professional exploring long-term residency</span><span class="sit-desc" id="s-ltr-d">The LTR has four categories with different criteria. Income alone doesn't decide eligibility.</span></span><span class="sit-visa">LTR</span></label>
+            <div class="sit-panel"><div class="inner">
+              <div class="sit-body" id="p-ltr" role="region" aria-labelledby="s-ltr-l">
+                <p class="result-label">Pathway to explore</p>
+                <h2 class="result-title">Long-Term Resident (LTR) visa</h2>
+                <p class="result-lead">The LTR is a separate long-term residency pathway with four categories, each with its own eligibility criteria. A high income doesn't mean you qualify automatically.</p>
+                <p class="result-sub">Key eligibility considerations</p>
+                <ul class="considerations">
+                  <li><span>The categories are Work-from-Thailand, Wealthy Pensioner, Wealthy Global Citizen and Highly Skilled Professional. <a href="https://www.issacompass.com/visas/long-term-resident-visa">See the LTR guide</a></span></li>
+                  <li><span>The Work-from-Thailand category is the one built for remote work, and it has its own income and employer criteria</span></li>
+                  <li><span>Check which category, if any, fits you before you apply</span></li>
+                  <li><span>If no category fits, the DTV may still suit remote work for employers or clients outside Thailand</span></li>
+                </ul>
+                <div class="cta-row">
+                  <a class="btn btn-primary" href="https://www.issacompass.com/find-my-visa" data-cta="eligibility-check" data-dest="quiz" data-visa="ltr" data-placement="hero">Check your eligibility</a>
+                  <a class="btn btn-secondary" href="https://wa.me/66626826204" data-cta="talk-to-advisor" data-dest="advisor" data-visa="ltr" data-placement="hero">Talk to an advisor</a>
+                </div>
+              </div>
+            </div></div>
+          </div>
+
+        </div>
+      </fieldset>
+
+      <p class="hint-link" id="hero-hint">Not sure which fits? <a href="https://www.issacompass.com/find-my-visa" data-cta="find-my-visa" data-dest="quiz" data-placement="hero">Take the 2-minute Find my visa quiz</a></p>
+      <p class="trust">TrustScore 4.7 out of 5 from 100+ reviews on <a href="https://www.trustpilot.com/review/issacompass.com" rel="noopener" target="_blank">Trustpilot</a>, and 4.8 out of 5 from 800+ Google reviews (as of November 2026).</p>
+    </div>
+
+    <!-- Supporting visual, after Issa's profession pages. Decorative: the same facts are in the text. -->
+    <div class="visual" id="visual" aria-hidden="true">
+      <svg class="lines" viewBox="0 0 480 460" fill="none" preserveAspectRatio="xMidYMid meet">
+        <path d="M 240 230 Q 160 155 78 62" stroke="#0E6E56" stroke-opacity=".13" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <path d="M 240 230 Q 318 155 400 62" stroke="#0E6E56" stroke-opacity=".13" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <path d="M 240 230 Q 160 308 78 396" stroke="#0E6E56" stroke-opacity=".13" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <path d="M 240 230 Q 318 308 400 396" stroke="#0E6E56" stroke-opacity=".13" stroke-width="1.5" stroke-dasharray="4 4"/>
+      </svg>
+      <span class="ring"></span><span class="ring r2"></span><span class="ring r3"></span>
+      <div class="disc">
+        <!-- Pen tool icon (Lucide "pen-tool", ISC licence): product design -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></svg>
+      </div>
+      <div class="fcard c1"><span class="ic"></span><span><small></small><b></b></span></div>
+      <div class="fcard c2"><span class="ic"></span><span><small></small><b></b></span></div>
+      <div class="fcard c3"><span class="ic"></span><span><small></small><b></b></span></div>
+      <div class="fcard c4"><span class="ic"></span><span><small></small><b></b></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     IA · Discover (hero) → Decide (options) → Validate (prepare, costs) → Build confidence
+     (how it works, visa-free vs DTV, FAQ) → Act (closing CTA).
+     Each section answers one question; facts live in one place and other sections point to it.
+     ============================================================ -->
+
+<!-- DECIDE · "How do the pathways differ?" Comparison, not a repeat of the hero selector.
+     Each pathway has its own structure, so the cards don't imply identical eligibility. -->
+<section id="options" data-decision="D3">
+  <div class="wrap">
+    <h2>Understanding your Thailand visa options</h2>
+    <p class="lead">Three pathways, built for different kinds of work. This is general guidance: whether one fits you depends on your own circumstances.</p>
+
+    <div class="cards">
+      <article class="card" data-card="dtv">
+        <p class="card-kicker">For remote work</p>
+        <h3>Destination Thailand Visa (DTV)</h3>
+        <dl class="card-dl">
+          <div><dt>May be relevant for</dt><dd>Remote employees and freelancers working for companies or clients outside Thailand</dd></div>
+          <div><dt>Purpose</dt><dd>Longer stays while you work remotely, under its workcation category. Valid for 5 years, with stays of up to 180 days per entry.</dd></div>
+          <div><dt>Keep in mind</dt><dd>Not intended for employment by a Thai company. Working with clients based in Thailand depends on your case.</dd></div>
+        </dl>
+        <a class="btn btn-primary" href="https://app.issacompass.com/welcome/d1y?visa=dtv" data-cta="explore-application" data-dest="apply" data-visa="dtv" data-placement="options">Explore DTV application</a>
+      </article>
+
+      <article class="card" data-card="non-b">
+        <p class="card-kicker">For a job in Thailand</p>
+        <h3>Non-Immigrant B visa and work permit</h3>
+        <dl class="card-dl">
+          <div><dt>May be relevant for</dt><dd>Professionals with a job offer from a company in Thailand</dd></div>
+          <div><dt>Purpose</dt><dd>Employment in Thailand, together with a work permit</dd></div>
+          <div><dt>Keep in mind</dt><dd>The work permit is usually arranged with your Thai employer. The documents depend on your employer and role.</dd></div>
+        </dl>
+        <a class="btn btn-primary" href="https://wa.me/66626826204" data-cta="talk-to-advisor" data-dest="advisor" data-visa="non-b" data-placement="options">Ask an advisor about Non-B</a>
+      </article>
+
+      <article class="card" data-card="ltr">
+        <p class="card-kicker">For long-term residency</p>
+        <h3>Long-Term Resident (LTR) visa</h3>
+        <dl class="card-dl">
+          <div><dt>May be relevant for</dt><dd>Professionals who meet the criteria of one of the LTR categories and want to live in Thailand long term</dd></div>
+          <div><dt>Purpose</dt><dd>A long-term residency pathway, separate from the DTV</dd></div>
+          <div><dt>Keep in mind</dt><dd>There are four categories, each with different criteria. A high income alone doesn't qualify you, so check which category fits first.</dd></div>
+        </dl>
+        <a class="btn btn-primary" href="https://www.issacompass.com/find-my-visa" data-cta="eligibility-check" data-dest="quiz" data-visa="ltr" data-placement="options">Check your eligibility</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VALIDATE · "What do I need to prepare?" The one place for document information.
+     Items required for every DTV are separated from embassy- or case-dependent items (checked with Issa). -->
+<section id="prepare" class="band" data-decision="D5 D11">
+  <div class="wrap">
+    <h2>What to prepare for the DTV</h2>
+    <p class="lead">This checklist focuses on the DTV workcation pathway. Requirements and accepted formats can vary by the embassy where you apply and by your circumstances, so confirm the current checklist with an advisor before applying. Non-B and LTR applicants have separate requirements.</p>
+    <p class="prep-legend"><span class="leg"><span class="src-tag official">Standard DTV requirement</span> part of the core DTV document set</span><span class="leg"><span class="src-tag case">Embassy-specific / case-dependent</span> confirm the current checklist with Issa and your embassy</span></p>
+
+    <div class="prep-grid">
+      <article class="prep">
+        <span class="src-tag official">Standard DTV requirement</span>
+        <h3>Financial evidence</h3>
+        <p>Proof of at least 500,000 THB in a personal bank account. Issa recommends preparing 6 months of statements showing the funds maintained for at least the last 3 months; confirm the exact statement period with your embassy.</p>
+      </article>
+      <article class="prep">
+        <span class="src-tag official">Standard DTV requirement</span>
+        <h3>Remote-work evidence</h3>
+        <p>Proof that you work for an employer or clients outside Thailand. The best documents for freelance work depend on your case.</p>
+      </article>
+      <article class="prep">
+        <span class="src-tag case">Embassy-specific requirement</span>
+        <h3>Criminal record clearance</h3>
+        <p>The Royal Thai Consulate-General in Osaka announced that, for applications submitted from 31 August 2026, applicants must provide a criminal record clearance certificate issued by their country of nationality. Accepted formats, translation and how recent it must be can vary by embassy; check the checklist for your application location.</p>
+      </article>
+      <article class="prep">
+        <span class="src-tag official">Standard DTV requirement</span>
+        <h3>Valid passport</h3>
+        <p>A valid passport is part of the core DTV application documents. Check the remaining validity required by the embassy where you apply.</p>
+      </article>
+      <article class="prep">
+        <span class="src-tag case">Embassy-specific requirement</span>
+        <h3>Proof of permanent residence</h3>
+        <p>The Royal Thai Consulate-General in Osaka announced that, from 31 August 2026, applicants must provide proof of permanent residence in the country or territory where they apply. Apply through the Thai embassy or consulate covering that country, not a third country where you're only visiting. Confirm whether the same rule and accepted evidence apply at your embassy.</p>
+      </article>
+      <article class="prep">
+        <span class="src-tag case">Varies by embassy or case</span>
+        <h3>Professional portfolio</h3>
+        <p>Can support your remote-work evidence, but isn't enough on its own. Whether it's accepted depends on the embassy and your case.</p>
+      </article>
+      <article class="prep">
+        <span class="src-tag case">Varies by embassy or case</span>
+        <h3>Additional DTV documents</h3>
+        <p>Your embassy may request additional evidence or specific document formats based on your circumstances. Confirm the current checklist before submitting your application.</p>
+      </article>
+    </div>
+    <p class="source">Sources: Issa Compass <a href="https://www.issacompass.com/visas/destination-thailand-visa">DTV guide</a> and <a href="https://www.issacompass.com/insights/thailand-dtv-visa-document-checklist-2026-every-file-format-and-embassy-specific">DTV document checklist</a>, checked 27 November 2026; the 31 August 2026 document changes cited above are from the <a href="https://osaka.thaiembassy.org/en/content/announcement-updated-requirements-dtv" rel="noopener">Royal Thai Consulate-General, Osaka</a>. This Osaka notice is an embassy-specific source, not proof that every Thai embassy applies identical document rules. Requirements and accepted formats can vary by application location and may change.</p>
+  </div>
+</section>
+
+<!-- VALIDATE · "What will it cost, and how long will it take?" Government fees and Issa fees kept apart.
+     The guarantee is explained once, here, next to the fees it refers to. -->
+<section id="costs" data-decision="D6 D7">
+  <div class="wrap">
+    <h2>Visa costs and processing time</h2>
+    <p class="lead">Government fees and Issa's service fees are separate payments.</p>
+    <div class="cost-grid">
+      <article class="cost-card">
+        <h3>Government visa fee</h3>
+        <p class="cost-figure">~13,000 THB <span>typical DTV fee</span></p>
+        <p>Set by each Thai embassy in local currency, so it varies by country (<a href="https://www.issacompass.com/insights/dtv-visa-total-cost-breakdown-government-fees-agent-charges-and-hidden-expenses-">Issa's DTV cost guide</a>). For the Non-B and LTR, check the current fee with the embassy where you apply.</p>
+      </article>
+      <article class="cost-card">
+        <h3>Issa service fee</h3>
+        <p class="cost-figure">Free <span>DIY plan</span></p>
+        <p>For the DTV, Issa lists a free DIY option and Full Service at $299, with a dedicated advisor, expert review and the money-back guarantee on eligible plans (checked 27 November 2026). Other service options may be available. <a href="https://www.issacompass.com/dtv-packages">Check the full current pricing</a> before you start.</p>
+      </article>
+      <article class="cost-card">
+        <h3>Processing time</h3>
+        <p class="cost-figure cost-figure-text">Varies</p>
+        <p>Processing time depends on your individual circumstances and the relevant embassy.</p>
+      </article>
+    </div>
+    <div class="guarantee">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+      <div>
+        <p><strong>Money-back guarantee (only on plans that expressly include it, such as eligible Full Service plans).</strong> If Issa submits a pre-qualified application for you and the government does not approve it, Issa refunds its service fee only. Government visa fees and other embassy or third-party charges are not refunded. The initial assessment fee is non-refundable.</p>
+        <p>Eligibility is confirmed by Issa's legal team before submission. Country-specific exclusions apply: the guarantee is not available for DTV applications submitted in Jakarta by Indonesian citizens or Indonesian permanent residents. Check your eligibility and the current terms with Issa before relying on the guarantee. The guarantee also requires you to provide all required documents and, for a DTV, apply through the Thai embassy or consulate covering your citizenship or documented legal residence. It does not apply if you miss a government appointment; fail to provide reasonably obtainable documents or requested notarisation/legalisation; leave the submission country during processing; do not maintain the required funds until a decision; intentionally omit material information or provide false information; fail to follow the application process; have a criminal record in any country; lose or damage your passport in a way that may cause rejection; or, under a managed-submission plan, require direct portal access or submit independently. <a href="https://www.issacompass.com/terms">Read the full guarantee terms</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILD CONFIDENCE · "What happens next?" -->
+<section class="band" id="how-it-works" data-decision="D5">
+  <div class="wrap">
+    <h2>How applying with Issa works</h2>
+    <ol class="steps">
+      <li class="step"><div class="step-num" aria-hidden="true">1</div><h3>Tell Issa about your situation</h3><p>Share how you work and who pays you. Issa reviews which visa may fit.</p></li>
+      <li class="step"><div class="step-num" aria-hidden="true">2</div><h3>Prepare your documents</h3><p>Use a checklist for your case. Issa checks your documents before submission.</p></li>
+      <li class="step"><div class="step-num" aria-hidden="true">3</div><h3>Proceed with your application</h3><p>Submit on the free DIY plan, or have an advisor handle it.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- BUILD CONFIDENCE · "Why not just enter visa-free?" Concise and factual. D13 · related guides (confirmed issacompass.com URLs). -->
+<section id="compare" data-decision="D8 D13">
+  <div class="wrap">
+    <h2>Why not just enter visa-free?</h2>
+    <p class="lead">Visa-free entry can work for a short trip. For longer remote-work stays, the DTV allows up to 180 days per entry over 5 years and has a category intended for remote work.</p>
+    <div class="table-wrap">
+      <table class="compare">
+        <thead><tr><th scope="col"><span class="small">Compared on</span></th><th scope="col">Visa-free entry</th><th scope="col" class="hl">DTV</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Stay per entry</th><td>Depends on your nationality and applicable entry rules</td><td class="hl"><strong>Up to 180 days</strong></td></tr>
+          <tr><th scope="row">Valid for</th><td>Each entry</td><td class="hl"><strong>5 years</strong>, multiple entry</td></tr>
+          <tr><th scope="row">Purpose</th><td>Short visits, such as tourism</td><td class="hl">Workcation category, including remote work for employers or clients outside Thailand</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:48px">Related guides</h3>
+    <div class="guides">
+      <a class="guide" href="https://www.issacompass.com/visas/destination-thailand-visa" data-cta="guide" data-placement="related"><b>Destination Thailand Visa guide</b><span>The DTV in full, for every profession</span></a>
+      <a class="guide" href="https://www.issacompass.com/90-day-report" data-cta="guide" data-placement="related"><b>90-day report in Thailand</b><span>Reporting your address during longer stays</span></a>
+      <a class="guide" href="https://www.issacompass.com/visa-faq" data-cta="guide" data-placement="related"><b>Visa FAQ</b><span>Common questions about Thai visas</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- BUILD CONFIDENCE · "What else do product designers ask?" Mirrors the FAQPage data word for word. -->
+<section id="faq" class="band" data-decision="D8 D14">
+  <div class="wrap">
+    <h2>Questions product designers ask</h2>
+    <div class="faq">
+      <details open><summary>How does my employment situation affect my visa pathway?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>It's the main factor. Remote work for employers or clients outside Thailand points towards the Destination Thailand Visa (DTV). A job with a company in Thailand points towards a Non-Immigrant B visa with a work permit. The Long-Term Resident (LTR) visa has four categories with different criteria, so a high income alone doesn't qualify you. Your job title alone doesn't decide it.</p></details>
+      <details><summary>Can I use my design portfolio as evidence of remote work?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>A portfolio can support your evidence of remote work, alongside documents such as an employment contract or client contracts. It isn't enough on its own and doesn't guarantee approval. Whether it's accepted depends on the embassy and your case, so Issa reviews it with you.</p></details>
+      <details><summary>Can I take on Thai clients while on a DTV?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Whether this is allowed depends on your situation, so this page doesn't give a general answer. Talk to an Issa advisor about your case before taking on clients based in Thailand.</p></details>
+      <details><summary>What documents might I need?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>It depends on your pathway. For the DTV, the core documents include proof of at least 500,000 THB in a personal bank account, evidence of remote work for employers or clients outside Thailand and a valid passport. Issa recommends preparing 6 months of bank statements, with the funds maintained for at least the last 3 months. Additional documents can be embassy-specific. For example, the Royal Thai Consulate-General in Osaka announced that, for applications submitted from 31 August 2026, applicants must provide proof of permanent residence in the country where they apply and a criminal record clearance certificate from their country of nationality. Check the current checklist for your application location. The Non-B and LTR have their own requirements, which Issa checks with you.</p></details>
+      <details><summary>Can I work for a Thai company on a DTV?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>The DTV is intended for remote work for employers or clients outside Thailand. If a Thai company is hiring you, a Non-Immigrant B visa with a work permit may be the route instead, usually arranged with your employer. Confirm your case with Issa.</p></details>
+    </div>
+
+    <div class="advisor">
+      <p>Still not sure which visa fits how you work?</p>
+      <a class="btn btn-secondary" href="https://wa.me/66626826204" data-cta="talk-to-advisor" data-dest="advisor" data-placement="faq">Talk to an advisor</a>
+    </div>
+  </div>
+</section>
+
+<!-- ACT · Closing CTA follows the selected situation. With no selection it offers general guidance
+     (Find my visa), never a DTV application by default. -->
+<section style="padding-top:80px" id="closing" data-decision="D9 D4">
+  <div class="wrap">
+    <div class="closing">
+      <div>
+        <h2>Ready to take the next step?</h2>
+        <p>Start with the pathway that fits your situation, or let an advisor check it with you first.</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary js-primary" href="https://www.issacompass.com/find-my-visa" data-cta="find-my-visa" data-dest="quiz" data-visa="" data-placement="closing">Find my visa</a>
+        <a class="btn btn-secondary js-secondary" href="https://wa.me/66626826204" data-cta="talk-to-advisor" data-dest="advisor" data-placement="closing">Talk to an advisor</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="sticky-cta" id="sticky-cta" data-decision="D2 D9">
+  <a class="btn btn-primary js-primary" href="https://www.issacompass.com/find-my-visa" data-cta="find-my-visa" data-dest="quiz" data-visa="" data-placement="sticky-mobile">Find my visa</a>
+</div>
+
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-top">
+      <img class="foot-logo" src="https://www.issacompass.com/assets/logo-black.svg" alt="Issa Compass" width="120" height="24">
+      <nav class="foot-links" aria-label="Footer">
+        <a href="https://www.issacompass.com/find-my-visa">Find my visa</a>
+        <a href="https://www.issacompass.com/visas/destination-thailand-visa">DTV guide</a>
+        <a href="https://www.issacompass.com/visas/long-term-resident-visa">LTR guide</a>
+        <a href="https://www.issacompass.com/visa-faq">Visa FAQ</a>
+        <a href="https://www.issacompass.com/is-issa-compass-legitimate">Is Issa legit?</a>
+        <a href="https://www.issacompass.com/terms">Terms</a>
+        <a href="https://www.issacompass.com/privacy">Privacy</a>
+      </nav>
+    </div>
+    <p class="foot-disclaimer">Issa Compass is a private visa service. It is not a government agency and is not affiliated with, endorsed by or acting on behalf of any government, embassy or immigration authority. All visa decisions are made by the relevant Thai authorities, and results vary by visa category, applicant and embassy. This page is general information, not legal advice.</p>
+    <p class="foot-proto">Prototype: a concept redesign for an Issa Compass take-home test, not an official Issa Compass page. It is set to noindex.</p>
+    <p class="foot-proto">Social preview photo: Andreas Brücker on <a href="https://unsplash.com" rel="noopener">Unsplash</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  /* ----------------------------------------------------------------
+     DESTINATIONS · Only confirmed issacompass.com / app / WhatsApp URLs. No URL is invented.
+     null = not confirmed yet. A link whose destination is null falls back to the
+     advisor route (never a fake link); visitors see no internal notice.
+     ---------------------------------------------------------------- */
+  var DESTINATIONS = {
+    // DTV: the application link Issa's own Digital Marketers page uses for "Start application"
+    // (inspected 26 Nov 2026). Non-B and LTR links are not confirmed yet.
+    apply:   { 'dtv': 'https://app.issacompass.com/welcome/d1y?visa=dtv', 'non-b': null, 'ltr': null },
+    // Confirmed: the WhatsApp advisor link used in Issa's own global menu (wa.me/66626826204),
+    // with this page named in the opening message, following Issa's pattern.
+    advisor: 'https://wa.me/66626826204?text=' + encodeURIComponent("Hi! I'm on the Issa Compass website page about \"Thailand Visa for Product Designers\" and I wanted to speak with an advisor."),
+    // Confirmed: Issa's "Find my visa" quiz (global nav). Used as the LTR eligibility step.
+    quiz:    'https://www.issacompass.com/find-my-visa',
+    guide:   null
+  };
+
+  /* D10 · Three locked situations, one visa direction each:
+     remote work for overseas companies/clients (employees and freelancers) → DTV,
+     job offer from a company in Thailand → Non-Immigrant B + work permit,
+     high-income remote professional seeking long-term residency → LTR (own criteria).
+     No option is preselected and there is no DTV default: until a choice is made, the
+     closing and sticky buttons offer general guidance ("Find my visa" quiz). After a choice,
+     hero, closing and sticky CTAs all point to that visa's next step. The LTR route leads
+     to an eligibility step (Issa's visa quiz), not to an application. */
+  var SITUATIONS = {
+    'remote-overseas': { visa: 'dtv' },
+    'thai-job-offer':  { visa: 'non-b' },
+    'ltr-residency':   { visa: 'ltr' }
+  };
+  var VISAS = {
+    'dtv':   { name: 'DTV',             label: 'Explore DTV application',             cta: 'explore-application', dest: 'apply' },
+    'non-b': { name: 'Non-Immigrant B', label: 'Ask an advisor about Non-B',          cta: 'talk-to-advisor',     dest: 'advisor' },
+    'ltr':   { name: 'LTR',             label: 'Check your eligibility',              cta: 'eligibility-check',   dest: 'quiz' }
+  };
+
+  /* Supporting visual: four floating info cards, one set per state (decorative, aria-hidden;
+     every fact shown here is also in the result text). */
+  var ICONS = {
+    briefcase: '<path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/>',
+    building:  '<rect width="16" height="20" x="4" y="2" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/>',
+    key:       '<circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/>',
+    shield:    '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+    calendar:  '<path d="M8 2v4M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
+    clock:     '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+    repeat:    '<path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/>',
+    wallet:    '<path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>',
+    file:      '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/>',
+    chat:      '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>'
+  };
+  var CARDS = {
+    'overview': [['briefcase','Remote work','DTV'],['building','Thai employer','Non-Immigrant B'],['key','Long-term stay','LTR'],['shield','Eligibility','Case by case']],
+    'dtv':      [['calendar','DTV validity','5 years'],['clock','Stay per entry','Up to 180 days'],['repeat','Entry type','Multiple entry'],['wallet','Funds to show','500,000 THB']],
+    'non-b':    [['file','Work permit','Required'],['building','Employer','Company in Thailand'],['shield','Eligibility','Case by case'],['chat','Next step','Ask an advisor']],
+    'ltr':      [['key','Pathway','Long-term residency'],['shield','Eligibility','Depends on category'],['briefcase','Categories','Four, each with own criteria'],['chat','Next step','Eligibility check']]
+  };
+  var visual = document.getElementById('visual');
+  function renderCards(key) {
+    var cards = visual.querySelectorAll('.fcard');
+    CARDS[key].forEach(function (c, i) {
+      cards[i].querySelector('.ic').innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + ICONS[c[0]] + '</svg>';
+      cards[i].querySelector('small').textContent = c[1];
+      cards[i].querySelector('b').textContent = c[2];
+    });
+  }
+  renderCards('overview');
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function destinationFor(a) {
+    var kind = a.getAttribute('data-dest');
+    if (kind === 'apply') return DESTINATIONS.apply[a.getAttribute('data-visa')] || null;
+    return DESTINATIONS[kind] || null;
+  }
+
+  // Set every CTA to its confirmed destination. If one is missing, fall back to the advisor.
+  function syncHref(a) {
+    var url = destinationFor(a);
+    a.toggleAttribute('data-fallback', !url);
+    if (!url) url = DESTINATIONS.advisor;
+    a.setAttribute('href', url);
+    if (/^https?:/.test(url)) { a.setAttribute('target', '_blank'); a.setAttribute('rel', 'noopener'); }
+  }
+  document.querySelectorAll('[data-dest]').forEach(syncHref);
+
+  /* ----------------------------------------------------------------
+     MEASUREMENT
+     situation_select · which situation visitors explore.
+     cta_click        · supporting metric: CTA click-through rate by visa type
+                        (cta = 'explore-application' | 'talk-to-advisor' | ...).
+     A CTA click is NOT an application start. The primary metric (visa-specific
+     application start rate) and the quality guardrail (pre-qualified application
+     rate) need events from Issa's application funnel / CRM, e.g. application_start
+     and application_prequalified. This page does not and cannot fire them.
+     ---------------------------------------------------------------- */
+  function track(data) {
+    window.dataLayer = window.dataLayer || [];
+    data.page = 'thailand-visa-for-product-designers';
+    window.dataLayer.push(data);
+  }
+
+  var sits = document.querySelectorAll('.sit');
+
+  function render(situation) {
+    var visa = SITUATIONS[situation].visa;
+    // Accordion: only the chosen option's container is open.
+    sits.forEach(function (el) { el.classList.toggle('is-open', el.getAttribute('data-sit') === situation); });
+    // Closing and sticky CTAs follow the choice: label, tracking name, visa id and destination together.
+    document.querySelectorAll('.js-primary').forEach(function (a) {
+      a.textContent = VISAS[visa].label;
+      a.setAttribute('data-visa', visa);
+      a.setAttribute('data-cta', VISAS[visa].cta);
+      a.setAttribute('data-dest', VISAS[visa].dest);
+      syncHref(a);
+    });
+    document.querySelectorAll('[data-card]').forEach(function (c) {
+      c.classList.toggle('is-match', c.getAttribute('data-card') === visa);
+    });
+    // Avoid two advisor buttons side by side when the primary already goes to an advisor.
+    document.querySelectorAll('.js-secondary').forEach(function (a) { a.hidden = VISAS[visa].dest === 'advisor'; });
+    // The general "Find my visa" hint is only for visitors who haven't chosen yet.
+    var hint = document.getElementById('hero-hint');
+    if (hint) hint.hidden = true;
+  }
+
+  // After a choice, bring the opened option (and its buttons) fully into view if needed.
+  function revealOpen() {
+    var open = document.querySelector('.sit.is-open');
+    if (!open) return;
+    var hdr = document.getElementById('site-header').offsetHeight;
+    var r = open.getBoundingClientRect();
+    var delta = 0;
+    if (r.top < hdr) delta = r.top - hdr - 12;
+    else if (r.bottom > window.innerHeight - 8) delta = Math.min(r.bottom - window.innerHeight + 24, r.top - hdr - 12);
+    if (delta) window.scrollTo({ top: window.scrollY + delta, behavior: reduce ? 'auto' : 'smooth' });
+  }
+
+  document.querySelectorAll('input[name="situation"]').forEach(function (input) {
+    input.addEventListener('change', function () {
+      var situation = input.value;
+      track({ event: 'situation_select', situation: situation, visa: SITUATIONS[situation].visa });
+      var visa = SITUATIONS[situation].visa;
+      render(situation);
+      if (reduce) { renderCards(visa); revealOpen(); return; }
+      visual.classList.add('is-switching');
+      setTimeout(function () { renderCards(visa); visual.classList.remove('is-switching'); }, 140);
+      setTimeout(revealOpen, 260); // after the panel has expanded
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-cta]');
+    if (!a) return;
+    track({
+      event: 'cta_click',
+      cta: a.getAttribute('data-cta'),
+      visa: a.getAttribute('data-visa') || null,
+      placement: a.getAttribute('data-placement'),
+      destination: a.hasAttribute('data-fallback') ? 'advisor-fallback' : 'confirmed'
+    });
+  });
+
+  /* ----------------------------------------------------------------
+     GLOBAL HEADER behaviour
+     ---------------------------------------------------------------- */
+  var siteHeader = document.getElementById('site-header');
+  function onScroll() { siteHeader.classList.toggle('is-scrolled', window.scrollY > 4); }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // Global menu advisor link uses the same confirmed destination as the page's advisor CTAs
+  var menuAdvisor = document.getElementById('menu-advisor');
+  if (menuAdvisor && DESTINATIONS.advisor) menuAdvisor.setAttribute('href', DESTINATIONS.advisor);
+
+  // Explore visas: country list switches the visa column (hover, focus or click)
+  document.querySelectorAll('.dd-countries button').forEach(function (btn) {
+    function pick() {
+      var c = btn.getAttribute('data-country');
+      document.querySelectorAll('.dd-countries button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      document.querySelectorAll('[data-visas]').forEach(function (ul) { ul.hidden = ul.getAttribute('data-visas') !== c; });
+    }
+    btn.addEventListener('mouseenter', pick); btn.addEventListener('focus', pick); btn.addEventListener('click', pick);
+  });
+
+  // Menu button: toggles the panel; Escape or a click outside closes it and returns focus
+  var menuBtn = document.getElementById('menu-btn');
+  var menu = document.getElementById('site-menu');
+  function setMenu(open, restoreFocus) {
+    menu.hidden = !open;
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    document.body.classList.toggle('menu-open', open);
+    if (!open && restoreFocus) menuBtn.focus();
+  }
+  menuBtn.addEventListener('click', function (e) { e.stopPropagation(); setMenu(menu.hidden, false); });
+  document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target)) setMenu(false, false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (!menu.hidden) { setMenu(false, true); return; }
+    var item = document.activeElement && document.activeElement.closest('.hdr-item');
+    if (item) document.activeElement.blur();
+  });
+  menu.querySelectorAll('.acc > button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var open = b.getAttribute('aria-expanded') !== 'true';
+      b.setAttribute('aria-expanded', String(open));
+      document.getElementById(b.getAttribute('aria-controls')).hidden = !open;
+    });
+  });
+
+  // D9 · Mobile sticky CTA shows only when neither the hero nor the closing buttons are on screen.
+  var sticky = document.getElementById('sticky-cta');
+  var watched = [document.getElementById('situation-selector'), document.getElementById('closing')];
+  if ('IntersectionObserver' in window && sticky) {
+    var onScreen = new Set();
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) onScreen.add(en.target); else onScreen.delete(en.target); });
+      sticky.classList.toggle('is-visible', onScreen.size === 0);
+    });
+    watched.forEach(function (el) { if (el) io.observe(el); });
+  } else if (sticky) { sticky.classList.add('is-visible'); }
+})();
+</script>
+</body>
+</html>
